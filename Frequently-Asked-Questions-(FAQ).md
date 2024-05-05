@@ -10,6 +10,7 @@ Unfortunately we have a typo in Table 11 of the technical report. The values of 
 
 Also, x TT should be negative, so -5.85m (the center of mass is upwind, toward the rotor)
 
+The other values in Table 11, in the aeroelastic models, and in the windIO yaml are correct.
 
 
 </details>
