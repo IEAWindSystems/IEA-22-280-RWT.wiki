@@ -25,6 +25,6 @@ We have received feedback that the state of the art of the maximum diameter at t
 
 <details>
 <summary><b><I>Is the floating tower too light? </i></b></summary>
-Yes, we have been told so.
+Yes, we have been told so and we are planning a redesign. Currently, floating and fixed-bottom towers are identical. However, loads in floating are higher and a new tower is needed.
 
 </details>
