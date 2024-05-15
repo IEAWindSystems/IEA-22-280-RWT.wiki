@@ -1,3 +1,3 @@
-Welcome to the IEA-22-280-RWT wiki!
+## Contents
 
 [Frequently Asked Questions](Frequently-Asked-Questions-(FAQ))
