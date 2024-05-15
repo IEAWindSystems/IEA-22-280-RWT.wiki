@@ -28,3 +28,9 @@ We have received feedback that the state of the art of the maximum diameter at t
 Yes, we have been told so and we are planning a redesign. Currently, floating and fixed-bottom towers are identical. However, loads in floating are higher and a new tower is needed.
 
 </details>
+
+<details>
+<summary><b><I>What is the basis of the airfoil polar 360 degree extrapolation? </i></b></summary>
+The report describes using the tool AirfoilPreppy for 360 degree extrapolation, but not what the maximum drag coefficients are based on.
+AirfoilPreppy can compute $C_{d-max}$ based on the blade aspect ratio (Cdmax = 1.11 + 0.018*AR), but for the IEA 22 MW RWT airfoil data $C_{d-max}$ is prescribed for each polar, with values $C_{d-max}$=1.5 for the 21% and 24% airfoils and $C_{d-max}$=1.3 for the airfoils further inboard. The choice of values are based on Zahle et al (https://doi.org/10.2514/6.2014-0359) and Bak et al (Risoe-R No. 1434(DA)). However, since aspect ratios of blades have generally increased since these studies, the airfoil characteristics in deep stall are quite uncertain.
+</details>
