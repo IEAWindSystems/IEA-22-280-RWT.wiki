@@ -34,3 +34,16 @@ Yes, we have been told so and we are planning a redesign. Currently, floating an
 The report describes using the tool AirfoilPreppy for 360 degree extrapolation, but not what the maximum drag coefficients are based on.
 AirfoilPreppy can compute $C_{d-max}$ based on the blade aspect ratio (Cdmax = 1.11 + 0.018*AR), but for the IEA 22 MW RWT airfoil data $C_{d-max}$ is prescribed for each polar, with values $C_{d-max}$=1.5 for the 21% and 24% airfoils and $C_{d-max}$=1.3 for the airfoils further inboard. The choice of values are based on Zahle et al (https://doi.org/10.2514/6.2014-0359) and Bak et al (Risoe-R No. 1434(DA)). However, since aspect ratios of blades have generally increased since these studies, the airfoil characteristics in deep stall are quite uncertain.
 </details>
+
+
+<details>
+<summary><b><I>What are the natural periods of the floating sytem? </i></b></summary>
+Surge: 107.9 s <br>
+Sway: 108.4 s <br>
+Heave: 17.4 s <br>
+Roll: 27.3 s <br>
+Pitch: 27.3 s <br>
+Yaw: 83.9 s <br>
+</details>
+
+
