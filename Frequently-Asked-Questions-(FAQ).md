@@ -47,3 +47,9 @@ Yaw: 83.9 s <br>
 </details>
 
 
+<details>
+<summary><b><I>What is the fundamental frequency of the floating tower?  Is the report accurate?</i></b></summary>
+The original report stated in Section 5.5 that the floating tower frequency is 0.22Hz.  Simulation shows a value closer to 0.32Hz.
+</details>
+
+
