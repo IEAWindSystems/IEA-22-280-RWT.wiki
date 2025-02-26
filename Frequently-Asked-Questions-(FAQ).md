@@ -1,6 +1,11 @@
 # Questions
 
 <details>
+<summary><b><I>The internal_structure_2d_fem contains definitions that are not documented in the current version of windIO, what is offset_plane?</i></b></summary>
+Correct. We anticipated that the used `offset_plane` section would be introduced sooner into windIO. During spring 2025 windIO will be updated to contain a method for intersecting the blade surface with a plane. Once solidified, the windIO defintion of the reference turbine will be updated. Until then, please use `start_nd_arc` and `end_nd_arc` defined for webs and spar caps.
+</details>
+
+<details>
 <summary><b><I>Are the values of the nacelle inertia correct? </i></b></summary>
 Unfortunately we have a typo in Table 11 of the technical report. The values of Ixx, Iyy, and Izz for the line Nacelle no hub/yaw were reported wrong 
 
