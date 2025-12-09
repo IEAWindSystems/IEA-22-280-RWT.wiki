@@ -58,3 +58,9 @@ The original report stated in Section 5.5 that the floating tower frequency is 0
 </details>
 
 
+<details>
+<summary><b><I>What is the diameter of the mooring chain?</i></b></summary>
+The correct nominal diameter of the mooring chain is 225 mm. In hydrodynamic calculations, this value is multiplied by 1.8, resulting in a hydrodynamic equivalent diameter of 405 mm. This is why GitHub shows 225 mm in the YAML file and 405 mm in MoorPy—both are correct.
+However, Table 19 in the technical report is incorrect and should list 225 mm, not 400 mm. Some figures in the report may also be affected, as they were generated assuming 225 mm value in MoorPy. Although 225 mm is on the very high end for chain diameter and was initially considered controversial, the mooring experts confirmed it is still reasonable as a future-looking assumption, not an error.
+</details>
+
