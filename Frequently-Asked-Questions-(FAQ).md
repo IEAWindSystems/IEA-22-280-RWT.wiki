@@ -64,3 +64,10 @@ The correct nominal diameter of the mooring chain is 225 mm. In hydrodynamic cal
 However, Table 19 in the technical report is incorrect and should list 225 mm, not 400 mm. Some figures in the report may also be affected, as they were generated assuming 225 mm value in MoorPy. Although 225 mm is on the very high end for chain diameter and was initially considered controversial, the mooring experts confirmed it is still reasonable as a future-looking assumption, not an error.
 </details>
 
+
+
+
+<details>
+<summary><b><I>Are there upper pontoons on the floating platform?</i></b></summary>
+Yes, there are upper pontoons on the floating platform, similar to the VolturnUS-S design of the IEA 15-MW reference turbine.  The pontoons were mistakenly omitted in the original report restored in later releases of the modeling files.
+</details>
